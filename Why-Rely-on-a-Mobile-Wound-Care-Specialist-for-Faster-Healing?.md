@@ -11,7 +11,7 @@ How Does Mobile Wound Healing Work?
 When you invite a _**[Mobile Wound Care](https://healix360.com/)**_ specialist to your home, you're harnessing a blend of medical expertise and convenience.
 Here’s how the process typically unfolds:
 
-**1. Initial Assessment:**The specialist evaluates the wound, overall health, and environment.
+**1. Initial Assessment:** The specialist evaluates the wound, overall health, and environment.
 
 **2. Personalized Plan:** A treatment strategy is created that accounts for the patient’s lifestyle, comorbidities, and risk factors.
 
@@ -19,7 +19,7 @@ Here’s how the process typically unfolds:
 
 **4. Monitoring Progress:** Regular follow-ups ensure timely adjustments and optimal healing.
 
-**5. Patient Education:**Teaching patients and caregivers proper wound care techniques.
+**5. Patient Education:** Teaching patients and caregivers proper wound care techniques.
 
 This approach empowers patients while dramatically improving outcomes.
 
