@@ -19,7 +19,7 @@ Here’s how the process typically unfolds:
 
 **4. Monitoring Progress:** Regular follow-ups ensure timely adjustments and optimal healing.
 
-**5. Patient Education: **Teaching patients and caregivers proper wound care techniques.
+**5. Patient Education:**Teaching patients and caregivers proper wound care techniques.
 
 This approach empowers patients while dramatically improving outcomes.
 
