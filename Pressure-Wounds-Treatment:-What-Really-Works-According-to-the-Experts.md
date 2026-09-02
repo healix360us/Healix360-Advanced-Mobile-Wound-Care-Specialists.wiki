@@ -6,7 +6,7 @@
 
 Pressure wounds, also called bedsores or pressure ulcers, are injuries to the skin and tissues caused by prolonged pressure. They usually develop over bony areas such as the heels, hips, or tailbone.
 
-Left untreated, these wounds can lead to life-threatening infections. According to the Agency for Healthcare Research and Quality, about 60,000 patients die every year from complications linked to pressure ulcers. That’s a grim reminder of why effective [[Pressure Wounds Treatment](https://healix360.com/)](https://healix360.com/) is absolutely critical. [[Contact](mailto:info@healix360.com)] a pressure ulcer specialist when you have concerns about a wound that may require professional evaluation.
+Left untreated, these wounds can lead to life-threatening infections. According to the Agency for Healthcare Research and Quality, about 60,000 patients die every year from complications linked to pressure ulcers. That’s a grim reminder of why effective [Pressure Wounds Treatment](https://healix360.com/)is absolutely critical. [Contact](mailto:info@healix360.com) a pressure ulcer specialist when you have concerns about a wound that may require professional evaluation.
 
 **The Role of a Pressure Ulcer Specialist**
 
